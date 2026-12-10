@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Pointer Lock is Used</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Pointer Lock 2.0</h1>
+    <p>Web Standard Lab <br> by: Lester Oliva</p>
+  </header>
+
+  <nav>
+    <a href="index.html">What is it?</a>
+    <a href="why.html">Why Important?</a>
+    <a href="how.html">How Used?</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+
+  <main>
+    <h2>How is Pointer Lock 2.0 Used?</h2>
+
+    <p>To use Pointer Lock you call a method on an element after the user clicks something. Most people use it on a canvas element that is showing a game or 3D scene. You write something like canvas.requestPointerLock() and you can also pass options if you want the unadjusted movement. When it works, a pointerlockchange event happens and then you listen for mousemove events. In the mousemove function you look at movementX and movementY to see how far the mouse moved and use those numbers to turn the camera or move something. The lock stays on until the user presses Escape or you call document.exitPointerLock().</p>
+
+    <p>A common example is a first-person game in the browser. The user clicks the canvas, the code locks the pointer, and then every time the mouse moves the game adds the movementX number to the left-right rotation and movementY to the up-down rotation. The page can also show a message that says press Escape to unlock the mouse. If the lock fails for some reason the pointerlockerror event fires and the page can tell the user. This same idea is used in a lot of WebGL demos and simple browser games.</p>
+
+    <p>It is also useful for looking around 3D models or moving around maps. For example a website that lets you spin a product around can lock the pointer so you can keep rotating it smoothly without the mouse stopping at the edge of the window. Developers need to test it in Chrome, Firefox, and Safari because not every browser has the newest options yet. When it is set up right, just a small amount of JavaScript lets the mouse control the page in a way that feels natural and free.</p>
+  </main>
+
+  <footer>
+    <p>Lab 10 - Pointer Lock 2.0</p>
+  </footer>
+</body>
+</html>

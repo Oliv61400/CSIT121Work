@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is Pointer Lock 2.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Pointer Lock 2.0</h1>
+    <p>Web Standard Lab <br> by: Lester Oliva</p>
+  </header>
+
+  <nav>
+    <a href="index.html">What is it?</a>
+    <a href="why.html">Why Important?</a>
+    <a href="how.html">How Used?</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+
+  <main>
+    <h2>What is Pointer Lock 2.0?</h2>
+
+    <p>Pointer Lock 2.0 is a web standard from the W3C that lets websites control the mouse in a special way. It gives JavaScript access to the raw movement of the mouse instead of just where the cursor is sitting on the screen. When you turn it on, the mouse cursor disappears and all the mouse events go to one element that you pick, like a canvas. This is version 2.0 of the standard, and it is still a Working Draft from February 2026. It builds on the original Pointer Lock Recommendation that came out in 2016.</p>
+
+    <p>The main idea is that the mouse can keep moving forever without hitting the edge of the window or the screen. Normally the cursor stops at the edge and you cannot get more movement data. With pointer lock the browser just tracks how much the mouse moved left, right, up, or down since the last time. It also has events called pointerlockchange and pointerlockerror so your code knows when the lock starts or if something went wrong. The standard explains all the rules for how this should work in every browser.</p>
+
+    <p>One new thing in version 2.0 is an options object you can pass when you request the lock. It has a setting called unadjustedMovement that can turn off the operating system mouse acceleration. This makes the movement more exact, which is useful for games. The standard also has rules so a website cannot lock the mouse unless the user clicks something first. Overall, Pointer Lock 2.0 is the official way for web pages to use the mouse like a free-moving input device without the usual screen limits.</p>
+  </main>
+
+  <footer>
+    <p>Lab 10 - Pointer Lock 2.0</p>
+    
+  </footer>
+</body>
+</html>
